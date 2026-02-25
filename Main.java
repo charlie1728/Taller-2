@@ -103,12 +103,16 @@ public class Main{
     }
 
     static void mostrarMenu() {
-        System.out.println("1. Crear Cliente");
-        System.out.println("2. Leer Clientes");
-        System.out.println("3. Actualizar Cliente");
-        System.out.println("4. Eliminar Cliente");
-        System.out.println("5. Registrar Pedido");
-        System.out.println("6. Salir");
+        System.out.println("\n╔════════════════════════════════════╗");
+        System.out.println("║    SISTEMA DE GESTIÓN DE CLIENTES  ║");
+        System.out.println("╠════════════════════════════════════╣");
+        System.out.println("║  1. Crear Cliente                  ║");
+        System.out.println("║  2. Leer Clientes                  ║");
+        System.out.println("║  3. Actualizar Cliente             ║");
+        System.out.println("║  4. Eliminar Cliente               ║");
+        System.out.println("║  5. Registrar Pedido               ║");
+        System.out.println("║  6. Salir                          ║");
+        System.out.println("╚════════════════════════════════════╝");
     }
 
 }
